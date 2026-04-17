@@ -25,6 +25,17 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
+## Structure (Core)
+
+- `app/`: Expo Router screens and layouts
+- `src/api/`: axios client, API endpoints, shared API types
+- `src/query/`: TanStack Query client + provider
+- `src/auth/`: auth API, store, queries, and types
+- `src/classes/`: class API, queries, types, and UI components
+- `src/ui/`: shared UI components
+- `src/theme/`: design tokens (colors, spacing, typography)
+- `src/hooks/`: shared hooks (color scheme, theme helpers)
+
 ## Get a fresh project
 
 When you're ready, run:
